@@ -1,8 +1,3 @@
-# SK-AI-Router-Gateway
-Lightweight Windows desktop gateway (.exe) unifying multiple free AI models (Nemotron, GLM, Solar, OpenRouter, Kilo) with smart auto-fallback support. 
-
-
-
 # SK AI Router Gateway 🚀
 
 **SK AI Router Gateway** is a lightweight desktop gateway application (`.exe`) that brings multiple free AI models together under a single unified interface. Built for reliability and uninterrupted workflows, it features an **intelligent Auto-Fallback system** that automatically switches to another available model if a provider goes down, hits a rate limit, or fails to respond.
